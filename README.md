@@ -1,7 +1,7 @@
 # VisualGrep (unofficial replacement)
 
-A from-scratch, unofficial replacement for Davide Ficano's discontinued
-**VisualGrep 1.3.x** for macOS: a visual `grep` that searches text (plain or
+A from-scratch, unofficial replacement for [Davide Ficano's discontinued
+**VisualGrep 1.3.x** for macOS](https://github.com/dafi?tab=repositories&q=VisualGrep&type=&language=&sort=): a visual `grep` that searches text (plain or
 regular expression) across folders, with include/exclude file filters, saved
 templates, Quick Look, "open in editor at line", and a `visgrep` command-line
 launcher.
